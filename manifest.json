@@ -1,0 +1,1150 @@
+{
+ "version": "7",
+ "dateien": [
+  {
+   "pfad": "D3D12/D3D12Core.dll",
+   "groesse": 5027640,
+   "sha256": "eddf4cff4eda8162624b88694ad2adf4b09bc5aee6339191f39adf8ae48b41e7"
+  },
+  {
+   "pfad": "LIESMICH.txt",
+   "groesse": 4476,
+   "sha256": "a07203a62523c7342f66066ddc5438acb8158d5adc9f6bedb7383fb901a9bebf"
+  },
+  {
+   "pfad": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+   "groesse": 145320,
+   "sha256": "815adf3d4786ec109c3fe7feee7f4ab533f6747b16da78cd6b29f3e99ab7e1e0"
+  },
+  {
+   "pfad": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+   "groesse": 7136688,
+   "sha256": "d17c4f1f8ca9d3f0bcc74ee52bd661ba833b76606dfb456bfcca5d6a9f2f936a"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+   "groesse": 1605,
+   "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+   "groesse": 60575,
+   "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+   "groesse": 29066,
+   "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+   "groesse": 2622,
+   "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/2.0/web.config",
+   "groesse": 11635,
+   "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+   "groesse": 1605,
+   "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+   "groesse": 60575,
+   "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+   "groesse": 33598,
+   "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+   "groesse": 2622,
+   "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.0/web.config",
+   "groesse": 18802,
+   "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+   "groesse": 1605,
+   "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+   "groesse": 60575,
+   "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+   "groesse": 34056,
+   "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+   "groesse": 2622,
+   "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/4.5/web.config",
+   "groesse": 18811,
+   "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/browscap.ini",
+   "groesse": 311984,
+   "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/config",
+   "groesse": 3815,
+   "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662"
+  },
+  {
+   "pfad": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+   "groesse": 25817,
+   "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+  },
+  {
+   "pfad": "Schrottfabrik.exe",
+   "groesse": 575488,
+   "sha256": "01575a907fe777a17ab07bb4403cd90720405b7cb839ad0b1fbd5854e83d88b5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Assembly-CSharp.dll",
+   "groesse": 447488,
+   "sha256": "872f24ae8106eb9ecf705d3ca86fafe7e20159fe9f9a10f7cf486fb3c38fbdf3"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Microsoft.Bcl.AsyncInterfaces.dll",
+   "groesse": 20264,
+   "sha256": "6f3e56e858ce98ef3fde01c35352fb1d69eaa5c5a9a7cdc6c4e7947cc21b1e3d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Mono.Security.dll",
+   "groesse": 241152,
+   "sha256": "205c812647fab63b2d10899e7334af7f0e3a28a63fee46878e82db7600429369"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Newtonsoft.Json.dll",
+   "groesse": 691712,
+   "sha256": "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Buffers.dll",
+   "groesse": 4608,
+   "sha256": "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Collections.Immutable.dll",
+   "groesse": 252712,
+   "sha256": "ff85e7211e9b2934be690c76c0c357a7b2309faf4eeedc3a5f355c6c909a9a19"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.ComponentModel.Composition.dll",
+   "groesse": 257024,
+   "sha256": "3f6525c61204b60ce8cecf180bb0d6cfb1987b35474433cbc6c7edc6e27e3080"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Configuration.dll",
+   "groesse": 124928,
+   "sha256": "cc4db1eaa12b7bbb2845140699e02d6e63f46b98129ffc0b429cfd4d75081c98"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Core.dll",
+   "groesse": 1113088,
+   "sha256": "0f9320825f6411560e58c2567a390e3160ce86ce7a7403194de8b0e9dcb90018"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Data.DataSetExtensions.dll",
+   "groesse": 29696,
+   "sha256": "f3827f2178ef30abc35a9ab3e44f0473e76aa7630216b1baf4228ffc07a632d5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Data.dll",
+   "groesse": 2125312,
+   "sha256": "7eeeb3c3ebe0a57dcd6ebfbbf9f30a677b2719893b73caef8b2ed22d8d50464b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Drawing.dll",
+   "groesse": 489984,
+   "sha256": "8ef2ccef225bcbd1c8dc3650c12f03bf502bf23514b9d267e20d5c74c7713ee7"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.EnterpriseServices.dll",
+   "groesse": 44544,
+   "sha256": "e834a396e85e3eda7877983312eabc9f4045a32107bde64d08e808728f8e241e"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.IO.Compression.FileSystem.dll",
+   "groesse": 18432,
+   "sha256": "36ef0a7347ac2e14da2897f04b68d79cdcdf517cddea61042ff53356416861b2"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.IO.Compression.dll",
+   "groesse": 114688,
+   "sha256": "f47739f3f23b0e57c37a54630bb29a94e56c36081fb231a20f4bb7188ce3a0ba"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.IO.Pipelines.dll",
+   "groesse": 85328,
+   "sha256": "381c8113f5893dbcae5751dfdc1e2fe682db1c8a48bd1881564f719c372254f4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Memory.dll",
+   "groesse": 4608,
+   "sha256": "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Net.Http.dll",
+   "groesse": 122880,
+   "sha256": "c3bb39b91fede30ef4eb6db052454993f36757415d224dc31956dbe0d13900a1"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Numerics.Vectors.dll",
+   "groesse": 12288,
+   "sha256": "065f4410a42a8490f75b654e30fcf8d039990dd96724bf3279dc6ef92d74be84"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Numerics.dll",
+   "groesse": 119296,
+   "sha256": "07a02d25473ad2b25e6baaef2f17ce37d3e3ed2de4138a3c0da85fa90fa47b31"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Reflection.Metadata.dll",
+   "groesse": 514856,
+   "sha256": "04655f70ffa341a94cef207001771b4b74d66965c6c84dafa9987314f50da518"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+   "groesse": 19256,
+   "sha256": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Runtime.Serialization.dll",
+   "groesse": 934400,
+   "sha256": "ea179d8dfd6bfa2ef1059a346f89a8e5e1e11062567bbfb38235888847a3cbe0"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Security.dll",
+   "groesse": 320000,
+   "sha256": "208733b85dcf00ef0ce2f313f8ca4c80d345486a70fd16a691d6e04d0b69aa8c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.ServiceModel.Internals.dll",
+   "groesse": 215040,
+   "sha256": "8c4811b07f4bb1106f98c3794ae1bf746359855acbf93284a2664310fe04e241"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Text.Encodings.Web.dll",
+   "groesse": 87336,
+   "sha256": "c5e199f48cb5a6d3b468155f85332d7f77da06a111a9e2dc6cb982dad0d1c95b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Text.Json.dll",
+   "groesse": 767824,
+   "sha256": "25eec4e3109566eba00019c44ce59cb0dafeb2c191ada7e74628f65eb1d3f321"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Threading.Tasks.Extensions.dll",
+   "groesse": 5120,
+   "sha256": "96150abdca5df4446b376560e069d59b3550212deda8cbdd316272f6b834f597"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Transactions.dll",
+   "groesse": 35328,
+   "sha256": "e8a94ed54cbda157ff214aa71c60caeec47197687bfd65c6bce76fed0f22ba60"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Xml.Linq.dll",
+   "groesse": 136704,
+   "sha256": "6e89534ddd3bb67078747ca6e747731570280416444588ac508b856fda07d758"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.Xml.dll",
+   "groesse": 3160064,
+   "sha256": "92deda080091da94648d1e1e2be41a66bce925d68e4cd8684541c80b651ce17e"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/System.dll",
+   "groesse": 2641920,
+   "sha256": "2e41fe284101bb8e091da84778b5ef50c1996c304bdc2d5bc1187d9bb8742d23"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Burst.dll",
+   "groesse": 5120,
+   "sha256": "628c444fc209d500b3ec3252e9fb0be5747c6716b14c1af23eb2e855fcae4eff"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+   "groesse": 5120,
+   "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Collections.dll",
+   "groesse": 10240,
+   "sha256": "d82a0d2601559009551f75321be6a28e39a0ea8a68cd28499627efc48669513c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Deformations.dll",
+   "groesse": 7168,
+   "sha256": "ddc92a04d09ac40a633e6eff5d0b417166aa74ddddd9a971caec97c5c2a0455d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Entities.Hybrid.HybridComponents.dll",
+   "groesse": 24064,
+   "sha256": "4487e393d4febdd804d1cb814a21943386effc433717cbd932dcd8ada146cea7"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Entities.Hybrid.dll",
+   "groesse": 188928,
+   "sha256": "c94e05adef3eea2c16a8280f253fd6611d7ee31210d2dbe5517293614875d5bd"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Entities.UI.dll",
+   "groesse": 7168,
+   "sha256": "f5e12aa1be77441cb03843a7f77548f6610c326014b1de871ef156c68ea77d4e"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Entities.dll",
+   "groesse": 1193984,
+   "sha256": "8ca636abc096ffd09a9b33336bcfef34ae0a5bc2c481b30061b342f16b265dac"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.InputSystem.ForUI.dll",
+   "groesse": 18944,
+   "sha256": "89f4f7607fb4305185decb371521f2b3f192759de3588bfdf7709a577da765bb"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.InputSystem.dll",
+   "groesse": 1126912,
+   "sha256": "e91259491b23aa119a3a48271fabfbdf3b538b85a0dc5deac74ed122e726bac1"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.InternalAPIEngineBridge.002.dll",
+   "groesse": 8704,
+   "sha256": "c30c6759197e08928b4bea23fa9d8f0074c7f5264af3b5abe59a262e9da9a252"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+   "groesse": 4096,
+   "sha256": "609b0f4bd97491af3d7e777aa67b341860b1bdc33b02811e98d1dfcb26e613f9"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Mathematics.Extensions.Hybrid.dll",
+   "groesse": 4608,
+   "sha256": "74f3d6bebe09b4fd1c93211b2af29fb39dd04d1b48b959247dae89f52f73af24"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Mathematics.Extensions.dll",
+   "groesse": 8704,
+   "sha256": "2e579e492dfedeefbbee1db69f5de523e2c17f68eac62cf1b1e24f4e0f722715"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Mathematics.dll",
+   "groesse": 5632,
+   "sha256": "7124571bcf14d529832b382e983ad7d5ee2260e7d5e602c73bc6298ad774c882"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.NetCode.Authoring.Hybrid.dll",
+   "groesse": 60416,
+   "sha256": "1f00620dff7eec95fa0d108664e2673ee01a47270ff97b95806170c0b3b4271d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.NetCode.EntitiesInternalAccess.dll",
+   "groesse": 10752,
+   "sha256": "cb4a28a9e938e9da6be1c38327279342fd5b7d4fd589922aafa0ddb37eac2bea"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.NetCode.Hybrid.dll",
+   "groesse": 29696,
+   "sha256": "3b420d09f7972252021f0280576e6f8857151a4a85db04d25582cb5fb2824eb4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.NetCode.PhysicsInternalAccess.dll",
+   "groesse": 4096,
+   "sha256": "910ccb40f963e4ea416ef458e92a00342446f2cb50c4f13cf7c721cda3d4d630"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.NetCode.dll",
+   "groesse": 1182720,
+   "sha256": "4f5290cc39322b9c73e973d68271bfb984fe2c55ca3f7a513f61d3d153bbf349"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Netcode.Runtime.dll",
+   "groesse": 689152,
+   "sha256": "40edc1c32f627a12db6ab0d1d7364106bba1ac74e2f988aad30dd56c6aec0c3d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Networking.Transport.NetcodeInterop.dll",
+   "groesse": 10752,
+   "sha256": "e225dc9fec7823eab184d67b57bbb79760e2652b8b9c63edc092c3443ceadb48"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Networking.Transport.dll",
+   "groesse": 215552,
+   "sha256": "3543d33fb1219e9be991cc7023744523d051ad471630967605bd4058485133e4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Profiling.Core.dll",
+   "groesse": 8192,
+   "sha256": "643081337caf2c7103d44ce1343a14313787131b12087bf7dc8c772a976bac9d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Scenes.dll",
+   "groesse": 92160,
+   "sha256": "35074f76fabd53ed3306d8f61079f119e6eca7531410ef5558044d0c9aa6a3bc"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.ScriptableBuildPipeline.dll",
+   "groesse": 9216,
+   "sha256": "f3bef9a7e9d63beb5f0be7e685f569bb25275f3dc0e08d63ba07ab46c3ac6083"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Scripting.dll",
+   "groesse": 76208,
+   "sha256": "a8f9ee6fcbaceaafcf2be8484a03cd210752532a0b89564a68839df50e8cee34"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Authentication.PlayerAccounts.dll",
+   "groesse": 41984,
+   "sha256": "73b25e9e63b39802c326a50ac5abf10a9a0dc59d28a2649979b6e9cee65ae6c5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Authentication.dll",
+   "groesse": 163840,
+   "sha256": "d2f192aab63738e33f4b7c3bfbfc4832deca764e688bd75d53e022345b77fa65"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Analytics.dll",
+   "groesse": 4608,
+   "sha256": "5bec24c31d63acdc5bda7cca201d9c393baffba969120c19e18af39984d624d3"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Components.dll",
+   "groesse": 11264,
+   "sha256": "222ff7b7bcb90106de01de93cfad386999ecea9241fe3a7573ff94b7485ddb8c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Configuration.dll",
+   "groesse": 13824,
+   "sha256": "db75589c05b000c048e430e6e9ddbb6e9975948dececd0ccc108f43e632022b9"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Device.dll",
+   "groesse": 6144,
+   "sha256": "aa45e237ddf26d1b639103b34d6e7c1b9704d735ebf9959d09f7362fbc6a37c5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Environments.Internal.dll",
+   "groesse": 4096,
+   "sha256": "126c65f7c0258f1c06e68eba12c3d3726a6ccd8dd084b8b52d295a46739ec423"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Environments.dll",
+   "groesse": 4608,
+   "sha256": "050c5b853e34cfaab9267214d7ff893b28a999917f42572d1f272493505d8755"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Internal.dll",
+   "groesse": 62976,
+   "sha256": "f3c22c2cb50fce0631877b3c0f13abc56c664cd261b91af16bcec55e384f162f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Networking.dll",
+   "groesse": 8192,
+   "sha256": "6a5a7a5a84bca0d0b8042ab037793c70b694cde489bb7102a5fefd8a49f5ef9d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Registration.dll",
+   "groesse": 18944,
+   "sha256": "5ff7f0be34d0f07e6589d5b05c4eed9135879278a25bd03460ca3026c4e3913b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Releases.Internal.dll",
+   "groesse": 4096,
+   "sha256": "6dd442c4f81fc73d55a18bc85d0f989738743b515eb490889f86d67e982f0c3b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Releases.dll",
+   "groesse": 4608,
+   "sha256": "ced431048e81e1534e8706575d7e6ca2f8c1e5868499e1a0483adff0dc451b31"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Scheduler.dll",
+   "groesse": 11264,
+   "sha256": "6c56b16f9fc272b1150a1348b337f6952d6e6111af47b0fbb0cc3ac10cd1221a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Telemetry.dll",
+   "groesse": 6656,
+   "sha256": "129f8c73332d1bef6cd11d98715194ba9976d64a63974d27f8d6ad10c09f07b2"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.Threading.dll",
+   "groesse": 6144,
+   "sha256": "b3b26bc02fabee265f2161374f91c5a2007ee2fa986a79407682239375b9b5e9"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Core.dll",
+   "groesse": 16384,
+   "sha256": "a5f0b3ee8eb8361821745c0769d13677fc6fb82160c2b88955608a491eb67e85"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Multiplayer.dll",
+   "groesse": 794624,
+   "sha256": "9c8f9269e39e73bae7a0b96e507811174447b07f7486b1100d1b2f774b40205b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.QoS.dll",
+   "groesse": 133120,
+   "sha256": "1f074124bd1b651e77c8fd606c4a8e24978cb78e43b435af0732265b48bfc2a5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Services.Wire.Internal.dll",
+   "groesse": 64512,
+   "sha256": "4e01810c405df67051d4facc2a60776f5bf8b516818cce81ab511076ca7d3de9"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.TextMeshPro.dll",
+   "groesse": 490496,
+   "sha256": "f07dfd2b9dc9cce09526d2d733e03f3318a47b0d332fccaba044838ae8a44ae4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Transforms.Hybrid.dll",
+   "groesse": 28160,
+   "sha256": "375fb2bf57d51614cf2ebeabc0ada7e52e5d83332d6f91599fc48e866e165e20"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/Unity.Transforms.dll",
+   "groesse": 37376,
+   "sha256": "a14c52939c175797be94a67097f38f2a1a68e20fc575a42141fdc8acae6b9521"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AIModule.dll",
+   "groesse": 90536,
+   "sha256": "5cc694f506c4a609fa74a06d19c3674e528ac1c15b55a4a88ed34998d70e568d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AMDModule.dll",
+   "groesse": 26544,
+   "sha256": "46622fbd2c9747f4db1dc95f9f169c1d925fbb0223cefa83c7741c262aa7cf56"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AccessibilityModule.dll",
+   "groesse": 51112,
+   "sha256": "cb6f78c1f0abb7c83399274e1e5233b0e186532730cea21e05882a2df0f189df"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+   "groesse": 166320,
+   "sha256": "c058d1deb17b04444b84ae2c3c8d47e8998338cd314ecf03a74eb8927af8447b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+   "groesse": 127920,
+   "sha256": "3cb2814250581bb306a0506c350f9e36b5397a68e24304ae56a836254adb78e3"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AnimationModule.dll",
+   "groesse": 228776,
+   "sha256": "cc5f581b0a7bb68a8f09244ddc73d25eecee6680ec29bd0cd4c46a0032951b60"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AssetBundleModule.dll",
+   "groesse": 44456,
+   "sha256": "81f37e232a485e2c3048870c53294fd7c983d7a99571ba7f6aca891fb3626c44"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.AudioModule.dll",
+   "groesse": 163760,
+   "sha256": "c3f6b2e13b83a7368a25a2446a03466ae45a969f550633d7ebf35fcdb5f4790b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.BurstModule.dll",
+   "groesse": 340400,
+   "sha256": "a36e06877a23a45b451a0d407fb0f850f38a58f62e7a09fc0fc00900c9bb838b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ClothModule.dll",
+   "groesse": 40368,
+   "sha256": "560434811108345d966362d712edd8077fcc9c230c43bb4b0940e8d23a88578c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ClusterInputModule.dll",
+   "groesse": 31656,
+   "sha256": "634e8835b3cbddad3477a793798937303e3aca6d103034f864054fe0e5a9fdcd"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+   "groesse": 30128,
+   "sha256": "7ab35ce64fd42ce68497eb7ad51945f7e1753010ce7ab39904a491002d67b5ec"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ContentLoadModule.dll",
+   "groesse": 60840,
+   "sha256": "a19fd38e5461930c6dedce5fe1b147b4b4f2cb344a3e294a6aae54be5b0f3000"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.CoreModule.dll",
+   "groesse": 2070440,
+   "sha256": "b5d2f06174ba45b8b5ca48795e4342ea456b58f49c4e9db52ac587ce0c0933c0"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.CrashReportingModule.dll",
+   "groesse": 30128,
+   "sha256": "8d48960e9d18c3752e0ff725c8077c2e0c7d634793edd26e8c97e1b114e9420a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.DSPGraphModule.dll",
+   "groesse": 34736,
+   "sha256": "f0dea2fb3fbaf450d7486c816dbb58e7a1a6d5a5cff7321dd7fc133bac3fc5eb"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.DirectorModule.dll",
+   "groesse": 45488,
+   "sha256": "88809de1e2b13ac063e4e5386e1ad59938920994b443acc60138fa31f1ad5904"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.GIModule.dll",
+   "groesse": 27560,
+   "sha256": "768043d5d6795ffb246d884174370327cfa35576c42b2563a47a5131d6652ad4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.GameCenterModule.dll",
+   "groesse": 48560,
+   "sha256": "76329a7c5aafe2821bb1efd3c25bd47d48b23af16f0c0b6556ec1f9b1f76ca4f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+   "groesse": 14248,
+   "sha256": "e7392b5e6d0117fea47d7342da49bdd082e84a618bf672241cf3d9b60fa01449"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.GridModule.dll",
+   "groesse": 35752,
+   "sha256": "483f12137ee0c47d51e2faf0c46fcf9d83c25d841ff242c29187d613bfbf6337"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+   "groesse": 108456,
+   "sha256": "e3cd7a1390bfe0087ccd40bb2ef351d6c24757731285ccbecff3bf5698bc0e0b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.HierarchyModule.dll",
+   "groesse": 119216,
+   "sha256": "72237ca8f732679bcb8c6c90ff3238730b2051f8b5c019133f9cec8b8a425548"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.HotReloadModule.dll",
+   "groesse": 27560,
+   "sha256": "2ed1aa5eee4bf560afbc30789b309c915c3bef092b4b7fb577770f9f37abae38"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.IMGUIModule.dll",
+   "groesse": 168368,
+   "sha256": "2d45d1132e19995d5fe5a9ae9764345e0c7081ba3cf5cf1389d003b1b92c7d4d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.IdentifiersModule.dll",
+   "groesse": 17840,
+   "sha256": "f55d73b31944c714fe1d7301f81c79e4db7d4c808f13454b0ad1b1d843562158"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ImageConversionModule.dll",
+   "groesse": 35752,
+   "sha256": "cf972b59c76be093049148f552e874123d78c8cf6d09ff493398459a2e7d664c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.InputForUIModule.dll",
+   "groesse": 57256,
+   "sha256": "4989f55c2f61d7bd691e5afb716fac7122592447d502d2ef1724c614331f6ac0"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.InputLegacyModule.dll",
+   "groesse": 44456,
+   "sha256": "27cd87e70be977bdc8686ededcb7963b9442dddb9050e6d88892bb5238400b91"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.InputModule.dll",
+   "groesse": 34728,
+   "sha256": "f639c2e38f533bbc5842efff0f97622a6947a9399498f9ac402b2285d6e3060d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.InsightsModule.dll",
+   "groesse": 44968,
+   "sha256": "52df3484509e11fdc911bb10d4f72250ba92daba8d2b7adc63df4117518ecf7a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+   "groesse": 30632,
+   "sha256": "04945f3acc28157d21dcf8d3e0ca10fdace198101417cf14a9f29fc96b131826"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.LocalizationModule.dll",
+   "groesse": 31144,
+   "sha256": "9a4f7d36e7d624d616a98c0fe851ee3bff948438412cf3d8c3de59163d10ad1b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.LocalizationRuntimeModule.dll",
+   "groesse": 161200,
+   "sha256": "606a699860ddbed8c5f3f6e6ce23da072700c20e6bda6b6bb1d926a647c2601e"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ManagedKernelModule.dll",
+   "groesse": 523688,
+   "sha256": "f6e2d3c609ac08320008f7eff2d3bf67a579e7fd0a0b9635ee7b3f19f85ceb4b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.MarshallingModule.dll",
+   "groesse": 111536,
+   "sha256": "cae22092500d9050c6d4424cd4e72d37901f1d15caa8fefeac5948df8ce485ac"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.MathematicsModule.dll",
+   "groesse": 741296,
+   "sha256": "d3026497de385b3d17d6e66c127cc723c6ed986805a8b1d8e4f63cc927277026"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.MultiplayerModule.dll",
+   "groesse": 20400,
+   "sha256": "56ffaeb41202f28715ed56814cd3e5974ed3c6970188cb31e06bfcd93d93ef35"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.NVIDIAModule.dll",
+   "groesse": 42928,
+   "sha256": "912cc6d0f96228bfa60b83471c0778210dfdd046d68aa0cbcec4f76a93ae5ca4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+   "groesse": 174504,
+   "sha256": "84aafcc6b48baf4d7a7eefba4e6d7475afacd7bcd345eb9d1fed5f2a2f9bfbe4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+   "groesse": 28592,
+   "sha256": "0480575bfffefe5334246066479707b7ccd158f92203a1800c06d3d50375083b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.Physics2DModule.dll",
+   "groesse": 231848,
+   "sha256": "b316f0122c0bb1c36f25b109e374c7981c9c454661c986d98ce1c6570d09cc88"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+   "groesse": 14248,
+   "sha256": "6ef5f14662a59e6ac6c1cd7d35c7a1ac41b8c39a2de977872f32e21857ea7b81"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.PhysicsCore2DModule.dll",
+   "groesse": 634800,
+   "sha256": "a180cfc0bba89bd0acd45e37100dce1f275db0b36b88bc6fba57e1dac1f6c3d0"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.PhysicsModule.dll",
+   "groesse": 191920,
+   "sha256": "637d9a897ae82f9b016755b4035e1bdd565dbf1afa07da6b603cc32840290998"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.PropertiesModule.dll",
+   "groesse": 128432,
+   "sha256": "e47f19f1f295c11b33648bc59f66b5b38e3677a6ae70ec46a387203fc24718b8"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+   "groesse": 30120,
+   "sha256": "7e91916f06dc98e351289f82525b17e7ab6a9a09207c2bdb4333da7ecc197204"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+   "groesse": 27560,
+   "sha256": "62256f297d02ce7cb3b99c1b074b9ff955aa2bd32d2a0bfbab54f7531765efd7"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+   "groesse": 31152,
+   "sha256": "f2f0f9d4b05e7fd75e9b736d2f63372d53a0d8f31eccc50c5cbd9db1f0bd413e"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ScriptingModule.dll",
+   "groesse": 71088,
+   "sha256": "529f0e6b3db66df3fa57dbbc2e13f5b6384df1f011568319047d77b6c9411eec"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+   "groesse": 27568,
+   "sha256": "f751b8edfcfa70f0e058ff04edee20c28daf4a08e93fb1fe56d466ce990af285"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.SmartStringsModule.dll",
+   "groesse": 178608,
+   "sha256": "440f2eca8fd62fcb8ce9ec22871e0b786fd1fdea897cebd78ac91f015f0f9323"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+   "groesse": 32680,
+   "sha256": "e89fe34630fd687163b14d0fb1409bd22c62b01905d0a2530c96509f016375be"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+   "groesse": 36784,
+   "sha256": "81208b15f25e41d18ad51f08f41146cabeb1a6e2932e04f3c68896bf17930a0d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.StreamingModule.dll",
+   "groesse": 30128,
+   "sha256": "e7f3fd3416c086b8bb9f8b200b13b6f4b1693e1eb0ba78c82bd0223af055a6d0"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.SubsystemsModule.dll",
+   "groesse": 47528,
+   "sha256": "594ccf0344d963e76d944b24a36f5213d591be71f8f043b4b713aac4c505e56d"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TLSModule.dll",
+   "groesse": 35760,
+   "sha256": "7ad7db3c63abf7afd43f745badc5e726eda5d73bd92d66d962825108970e9fe4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TerrainModule.dll",
+   "groesse": 136616,
+   "sha256": "45a35137bcbd7a0f7f96750ca5685a8e3269ec6bcff65c9b5d7b27a59a541e54"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+   "groesse": 30128,
+   "sha256": "a1ffa56172de24e2ea5e53be736340a395e7977881d9f0a860fdae0e9ede0c7a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TetgenModule.dll",
+   "groesse": 27560,
+   "sha256": "50cf0e19187d9135780f2fd52786f849aa835f3d94b06c59f944b6937b987d01"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+   "groesse": 96176,
+   "sha256": "ceba2130a78254e474e9f8d44792d8ff51d59e1d9e947e7c68f18cb7d6350f20"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+   "groesse": 343976,
+   "sha256": "c0e4ffe72550e6efe63e869850de6bca17768fae3d7038fbe438dccb219f5515"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TextRenderingModule.dll",
+   "groesse": 40880,
+   "sha256": "21cb0b10b0856bd69a8b93c2d7d0d4692f320e19c507426124df8b7f17af8bf8"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TilemapModule.dll",
+   "groesse": 79792,
+   "sha256": "a861c7db6696e5ed4daa3a24094e7d028a57743d35a4317ae42d1c0bbbcf2115"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.TimelineFoundationModule.dll",
+   "groesse": 168880,
+   "sha256": "81a37c5ac73f686d15aca5e7da72e5e3ed8b41521f5f705ee039796fdd637ff8"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.U2DRuntimeModule.dll",
+   "groesse": 75176,
+   "sha256": "a70fd62596127d94b0fae03a2d3908b2cdeb9b364178e288d0d7bf895e80fd4c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UI.dll",
+   "groesse": 280064,
+   "sha256": "b088ac949789649239d105ec126e09b8634de2ddbb6233fa492b69c475d0bb67"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UICommonModule.dll",
+   "groesse": 36272,
+   "sha256": "2deaac10214d2e0c2bd0f06110d7b26d25b77662552d9b2ca74202541a4cd26c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UIElementsModule.dll",
+   "groesse": 2976168,
+   "sha256": "e6fed0385e3c8711a8a537a1f60a880248d3b4586326250c3af3331b8cc0f779"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UIModule.dll",
+   "groesse": 60840,
+   "sha256": "86640e5a7fedd2687cb630481672222fd4d0a3a1319262ddeaaac2a9c5404871"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UmbraModule.dll",
+   "groesse": 27560,
+   "sha256": "4566d2b4f9b3f37a71cddd2ce5b701d88138e38976f7b8c73671f0ac8b7b528f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+   "groesse": 51120,
+   "sha256": "7a2cb735cfeb89513554b099950b79ffc0e0166c70142ee1e3cdc664c805c729"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+   "groesse": 63400,
+   "sha256": "f270508891679723973d5ea1ecca0e430cecb386b8eb3e52c46a5eac4e5c375b"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityConnectModule.dll",
+   "groesse": 32168,
+   "sha256": "76a11ef16a19ed6f1329b566ad0480372fb3e70157eb2662e858bc51335f0f2f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityConsentModule.dll",
+   "groesse": 17328,
+   "sha256": "4a18ec20b495f7e2289c11f7a5af0f8b9a13f78060d8034d0ccc939a70a39a75"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityCurlModule.dll",
+   "groesse": 29616,
+   "sha256": "fb3ea51a2f9a5f39bbed63f3a025c2cd7271af1e9066561458b69f719104544a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+   "groesse": 32168,
+   "sha256": "45dc59265df54695bfe3d95ede05a020b28c2801b1be863a0d0aec5f6dfc31e3"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+   "groesse": 31656,
+   "sha256": "033426bea0795972bbc044256c344b873cd3d1ef7de37cb4c3a78b2b902dad0c"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+   "groesse": 83888,
+   "sha256": "e4ef9de0869d76c6adcb2968902c03063b60b24a924a6d12db35ad324bf3e903"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+   "groesse": 31152,
+   "sha256": "3edf08d965ec266e27f7224d8490d8656792a125fcb0605949605add7aab03b4"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+   "groesse": 36264,
+   "sha256": "9d5624d010570233ce663fecfef4347b7e04d9310edf09a0214ef0348c732261"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.VFXModule.dll",
+   "groesse": 85416,
+   "sha256": "f09fb8451fae959c57e1e39226bb8f31ace7c2031810c41f9c5b5e247347fcbe"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+   "groesse": 235440,
+   "sha256": "3e2d36328e6f7eab8245674b618efa77fb070bfbd6b092277413dafe68d83950"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.VehiclesModule.dll",
+   "groesse": 35760,
+   "sha256": "3dc3bc5c8c87b41f4bc6645dfeebc903aa3abac60a6184f6c908500fdfe3a357"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.VideoModule.dll",
+   "groesse": 49576,
+   "sha256": "762c0bf68b57ad3360c7a2c072ac8145601ccc35d75f579c6d73c978fc8a65fa"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+   "groesse": 46504,
+   "sha256": "087d283410f66d9da4cdc2c27e1d7aba6cc0934f6a9a6aecae2649ee60e0c2c3"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.WindModule.dll",
+   "groesse": 31152,
+   "sha256": "bc66c48f699186a1e9f55fc59dea3951100162a5db5234d2a943fbf0973f99ae"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.WindowingModule.dll",
+   "groesse": 37808,
+   "sha256": "08ccca4e9515432ffc6489d2fe2c4786fb8d3880a0dbfdf23c44aca008f2f0fb"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.WindowsWindowingModule.dll",
+   "groesse": 15272,
+   "sha256": "ab196e76349440f4df47f9eface653c73946e85d6c45587b84b570deef9ac9e2"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.XRModule.dll",
+   "groesse": 99752,
+   "sha256": "90446a4f884639e9d333922c127fb3976edc7db73e4626e1f8146ee9628fc206"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/UnityEngine.dll",
+   "groesse": 258992,
+   "sha256": "343af15358386aac11cdb95181ac50fc96b1843a1c591d1f609b446170fb2e07"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/mscorlib.dll",
+   "groesse": 4632064,
+   "sha256": "9e65dd99c2d5b0c6b76f2132c25ea145fc06c2a71844921647af08e0ae1c1fa3"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/netstandard.dll",
+   "groesse": 90112,
+   "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/unity-websocket-sharp.dll",
+   "groesse": 216064,
+   "sha256": "527bb744ff0069bd7643ba0ea83012f55b93b6642a2a2098ec59358b13dd9c7f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Managed/websocket-sharp.dll",
+   "groesse": 248320,
+   "sha256": "0113ac17878d4fe992fa487c4fd9a8fa3850d4fa4b64cab45ecf782a3d6fef7a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Plugins/x86_64/lib_burst_generated.dll",
+   "groesse": 5286400,
+   "sha256": "28f1d8efbfab70184dee750d8788b98d149c899cddfa96401a46553b3e77ba43"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Resources/unity default resources",
+   "groesse": 1103392,
+   "sha256": "93d895c89a0978d8c8af938456b9934d93a6e3d88771ceb4814be661f5d80755"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/Resources/unity_builtin_extra",
+   "groesse": 1247696,
+   "sha256": "93d23a4fdbb0f762e1c9659a0ae87e4022fe846a98cb055e6d1af04dfabd7128"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/RuntimeInitializeOnLoads.json",
+   "groesse": 13133,
+   "sha256": "b0ed2fcbe4465aadd1b6bfaf529ad5b33952f30117fd164dc094260c48ae79be"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/ScriptingAssemblies.json",
+   "groesse": 5400,
+   "sha256": "85e283e353ce7bf4073cc63b64f33c769daae9b19d15631b1e74dc1df1aa78be"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/StreamingAssets/EntityScenes/scene_info.bin",
+   "groesse": 116,
+   "sha256": "eae19cf3a73d15fcc8563d56f57ce809967ccecd3c53f5a6e2bd55b6fe58face"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/StreamingAssets/UnityServicesProjectConfiguration.json",
+   "groesse": 2733,
+   "sha256": "662f64b4adccdf4a59f4f0168e100fd39c269c3f29d6f43ba2d6dcefc974f6a5"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/app.info",
+   "groesse": 25,
+   "sha256": "7bb4522bb68f571cf671221f663174cef4e1f9bfae1f1c32d48f988aaf58cec0"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/boot.config",
+   "groesse": 182,
+   "sha256": "0498a4b8609afa485c67593c4a259d56127d5e67c9f3d7c57825513aa6062d63"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/globalgamemanagers",
+   "groesse": 130212,
+   "sha256": "b895970b8aca2136ffeb7df18dd50f3277c078d6331514c35e9eff3869b2941f"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/globalgamemanagers.assets",
+   "groesse": 350084,
+   "sha256": "ee93654c8874f1900276d8450b786f6d4aca4c5a2e95ea03602aeae0384352fb"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/globalgamemanagers.assets.resS",
+   "groesse": 2796240,
+   "sha256": "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/level0",
+   "groesse": 764,
+   "sha256": "fbefee33383f0b31a8c6402622555e93a23e3f7c81c96f091bb1c12ec4ecd521"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/resources.assets",
+   "groesse": 76048,
+   "sha256": "ecd0e5dc8c9dcb8ebae88a9e4d5feabbd4f94879499c71acbd29794b5f50dae8"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/sharedassets0.assets",
+   "groesse": 12192,
+   "sha256": "8b29ca33879722fa65572c9cd5aabd930325ba1d388d88bf47d71a8687c07cab"
+  },
+  {
+   "pfad": "Schrottfabrik_Data/sharedassets0.assets.resS",
+   "groesse": 524288,
+   "sha256": "87a4847eade1de49f6aac782a74b9929acbdb3c0f8b36d7750474215f1880479"
+  },
+  {
+   "pfad": "UnityCrashHandler64.exe",
+   "groesse": 1550248,
+   "sha256": "628801e4b91c6953bd63c5c25eae3391165b5b26c2add8eec1e32aff5a086ba5"
+  },
+  {
+   "pfad": "UnityPlayer.dll",
+   "groesse": 40591792,
+   "sha256": "fe1ade74c8f13458f350684ca92c1ac70df61193b287ff91fa934623c4914fec"
+  },
+  {
+   "pfad": "concrt140.dll",
+   "groesse": 374200,
+   "sha256": "54716f0738af891f283d213b5c8d11b25896bb8ee3097d301eae718560cf974e"
+  },
+  {
+   "pfad": "dstorage.dll",
+   "groesse": 206904,
+   "sha256": "cae65787f61514bec6f012f44546e68b19e39d8854a9ab52af813370d44b272a"
+  },
+  {
+   "pfad": "dstoragecore.dll",
+   "groesse": 1482784,
+   "sha256": "cf85b19a92a8276f8baca0db9bbcd60735bad50768deb303d310e84d5f4fdd11"
+  },
+  {
+   "pfad": "msvcp140.dll",
+   "groesse": 643512,
+   "sha256": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca"
+  },
+  {
+   "pfad": "msvcp140_1.dll",
+   "groesse": 35768,
+   "sha256": "206c931bf90fdad8816de3b5e2ef80b2bcaa9406c89ecc05fe6fddffe251e982"
+  },
+  {
+   "pfad": "msvcp140_2.dll",
+   "groesse": 274872,
+   "sha256": "d50d7883f20d1dc6191768d3746f52dd9cac89c346ffaed5be1f110c2f34a838"
+  },
+  {
+   "pfad": "msvcp140_atomic_wait.dll",
+   "groesse": 57792,
+   "sha256": "3d0cbfaa1bf3eecf5a3f4491d2960ee803cb994f30292c6adc4a07c498f60e2b"
+  },
+  {
+   "pfad": "msvcp140_codecvt_ids.dll",
+   "groesse": 31160,
+   "sha256": "8a65c7596ef2e6938731f5a1058e7e40145b6d97967cc649231a076b9a608d78"
+  },
+  {
+   "pfad": "vcruntime140.dll",
+   "groesse": 178616,
+   "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7"
+  },
+  {
+   "pfad": "vcruntime140_1.dll",
+   "groesse": 50112,
+   "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e"
+  },
+  {
+   "pfad": "vcruntime140_threads.dll",
+   "groesse": 38840,
+   "sha256": "40f39e8cee5f5a531b4010e18b807e8fe265b908dc58f959ecb7ebc6ea6cb11a"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+﻿SCHROTTFABRIK - Koop-Fabrikspiel (Version 7)
+
+STARTEN:   Die ZIP-Datei erst KOMPLETT entpacken (Rechtsklick > "Alle extrahieren"),
+           dann Schrottfabrik.exe starten. Startet im Vollbild.
+           Warnt Windows: Das Spiel ist selbst gebaut und nicht signiert.
+
+ZIEL:      Den Schrottberg komplett wegschaffen. Nebenbei 5 goldene Zahnräder finden.
+
+SO LÄUFT ES:
+  Du startest mit bloßen Händen. Schrott aufsammeln, mit Rechtsklick in die Verkaufsgrube
+  werfen, Geld verdienen, im Tech-Tree die Schaufel und den Eimer kaufen, weiter
+  forschen, dann die Fabrik bauen: Greifarm -> Förderband -> Schredder -> Schmelze ->
+  Presse -> Montagewerk -> Grube. Roher Schrott bringt nur ein paar Cent, verarbeitet viel
+  mehr. Später kommen Großfabriken dazu: Motorenwerk -> Autowerk -> Flugzeugwerk ->
+  Raketenwerk (bis zum 9-fachen). Alle Fabriken findest du auf Taste 6.
+
+STEUERUNG:
+  WASD laufen, Shift rennen, Leertaste springen, Maus umsehen
+  1 Hände/Schaufel, 2 Eimer (erst kaufen), 3 Bänder, 4 Greifer, 5 Drohnen, 6 Fabriken, 7 Strom
+  Dieselbe Zahl nochmal (oder Mausrad): nächste Sorte
+  Linksklick: sammeln / schaufeln / bauen (Bänder und Strommasten: ziehen)
+  Rechtsklick: Ladung werfen (Grube, Band, Fabrik, Greifarm, Boden) / abreißen
+               (mit dem Strommast in der Hand geht nur die Leitung weg)
+  R drehen, Tab Tech-Tree (oder E am Terminal)
+  Esc Menü (Code, Spieler, kurze Hilfe, Einstellungen)
+  F11 Vollbild
+
+STROM:
+  Greifarme und Drohnen brauchen Strom. Förderbänder und Fabriken nicht.
+    1. Im Tech-Tree "Stromfabrik" erforschen.
+    2. Taste 7: Stromgenerator hinstellen (10 kW, reicht für 5 kleine Greifarme).
+       Davon gibt es höchstens 3.
+    3. Nochmal 7: Strommasten setzen und ziehen - vom Generator Richtung Arm oder Dock.
+       Beim Ziehen setzt das Spiel die Masten von selbst im richtigen Abstand.
+       Die Leitung läuft oben, ein Verlängerungskabel geht hinunter.
+  Reichweite: ein Mast versorgt 2 Felder weit (geradeaus in alle vier Richtungen).
+  Mit dem Upgrade "Lange Leitungen" im Tech-Tree sind es 3 Felder.
+  Auch der Generator selbst reicht so weit, ganz in der Nähe geht es also ohne Masten.
+  Die Leitung darf auch über Bändern, Maschinen und Armen laufen.
+  Zu wenig Strom: alles am selben Netz wird langsamer. Kein Strom: es arbeitet nicht.
+
+BRENNSTOFF (große Kraftwerke):
+  Kraftwerk, Reaktor und Fusionsreaktor sind groß (2x2 Felder) und liefern nur Strom,
+  wenn Schrott im Tank ist.
+  Füttern: Schrott mit Rechtsklick reinwerfen, per Förderband liefern oder einen Greifarm
+  direkt daneben stellen. Der Balken über dem Kraftwerk zeigt, wie voll es ist.
+  Verbrannt wird nur, was wirklich gebraucht wird (die Generatoren liefern zuerst).
+  Verarbeiteter Schrott brennt länger. Verbrannter Schrott zählt als weggeschafft, bringt
+  aber kein Geld.
+  Später im Tech-Tree auch: Turbinen, Sparmotoren und Supraleiter.
+
+ALLES ABREISSEN:  Im Esc-Menü gibt es den Knopf "Alles abreißen" (mit Nachfrage).
+           Alles Gebaute verschwindet, das Geld gibt es zurück.
+
+GREIFARM:  Greift rundherum alles in seiner Reichweite und legt auf ein Band daneben.
+           Roboter brauchen breite Bänder, um voll zu laden.
+
+HALLE VERGRÖSSERN:
+  Im Tech-Tree "Hallenanbau" (links und rechts je 10 Felder mehr), danach "Große Halle"
+  (nochmal je 10 Felder, dazu 12 Felder mehr Tiefe).
+
+STUFEN (im Menü wählen):
+  Schicht      5.000 Teile   kurz
+  Werk        50.000 Teile   mittel
+  Konzern    500.000 Teile   lang
+  Imperium 5.000.000 Teile   sehr lang
+  Jede Stufe hat ihren eigenen Spielstand. Gespeichert wird automatisch beim Host.
+  Spielstände aus Version 3 bis 6 laufen weiter, Schaufel und Eimer behältst du (gekaufte Detektor-Upgrades gibt es als Geld zurück). Große Kraftwerke werden auf 2x2 umgebaut;
+  wo kein Platz ist, gibt es das Geld zurück. Überflüssige Masten werden abgebaut und
+  erstattet. Bei Version 3 brauchen Greifarme und Drohnen erst Strom.
+  Spielstände aus Version 2 werden nicht übernommen.
+
+ZUSAMMEN SPIELEN (bis 4 Spieler, über das Internet, kein gemeinsames WLAN nötig):
+  1. Einer klickt "Online-Koop hosten". Der Beitrittscode steht im Esc-Menü
+     (er ist auch schon kopiert).
+  2. Den Code an die Freunde schicken.
+  3. Die Freunde geben ihn im Menü ein und klicken "Beitreten".
+  Der Host muss das Spiel offen lassen. Alle brauchen dieselbe Version.
